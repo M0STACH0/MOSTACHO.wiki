@@ -1,7 +1,7 @@
 Para los recursos que utilizará el sitio web se van a implementar la siguientes nomeclaturas
 
-Img: Para todos los archivos de imágenes. 
-Css: Para todos los archivos css.
+Img: Para todos los archivos de imágenes. ************
+Css: Para todos los archivos css.****
 Js: Para todos los archivos javascript
 
    ## Naming Conventions
