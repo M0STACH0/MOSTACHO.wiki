@@ -12,7 +12,7 @@ Js: Para todos los archivos javascript
 5.	Los nombres de clase deben ser sustantivos, nunca adjetivos.
 ## Commenting Conventions
 Con las convenciones de comentario lo que se hará es implementar el double slash (//) seguido del comentario a agregar para asi poder identificar el códgio mejor en caso de que algún otro programador desee hacerle mejoras o reparar bugs.
-## ## Project File Structures
+## Project File Structures
 Para llevar un mejor rendimiento y orden en la creación del código del sitio web se utilizará Zend Framework , el cual en PHP es una herramienta de gran ayuda ya que hace más fácil entender el código y lo hace reusable.
 ## Layout Conventions
 Para esta categoría se utilizarán diferentes librerias y templates lo cual nos hará ahorrar tiempo a la hora de estar programando las partes funcionales del sitio web.
